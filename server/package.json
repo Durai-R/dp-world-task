@@ -1,0 +1,27 @@
+{
+  "name": "document-intelligence-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^1.11.0",
+    "@napi-rs/canvas": "^0.1.80",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "file-type": "^22.3.0",
+    "mongoose": "^8.16.4",
+    "multer": "^2.0.2",
+    "pdfjs-dist": "^4.10.38",
+    "pdfkit": "^0.21.0",
+    "zod": "^4.0.5"
+  }
+}

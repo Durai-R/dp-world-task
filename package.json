@@ -1,0 +1,8 @@
+{
+  "name": "document-intelligence",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  }
+}
